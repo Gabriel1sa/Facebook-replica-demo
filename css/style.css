@@ -1,0 +1,128 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  color: #1c1e21;
+}
+
+.container{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 90px;
+  padding: 40px;
+}
+
+/* LEFT SIDE */
+.left{
+  width: 520px;
+  padding-bottom: 60px;
+}
+
+.logo{
+  margin: 0;
+  font-size: 72px;
+  font-weight: 800;
+  color: #1877f2;
+  letter-spacing: -2px;
+}
+
+.subtitle{
+  margin: 10px 0 0;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.2;
+  width: 420px;
+}
+
+/* RIGHT SIDE */
+.right{
+  width: 400px;
+}
+
+.card{
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.input{
+  width: 100%;
+  padding: 14px 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 17px;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+.input:focus{
+  border-color: #1877f2;
+}
+
+.btn{
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login{
+  background: #1877f2;
+  color: white;
+}
+
+.forgot{
+  display: block;
+  text-align: center;
+  margin: 14px 0;
+  font-size: 14px;
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.line{
+  height: 1px;
+  background: #dadde1;
+  margin: 16px 0;
+}
+
+.create{
+  width: 70%;
+  display: block;
+  margin: 0 auto;
+  background: #42b72a;
+  color: white;
+  font-size: 17px;
+}
+
+.below{
+  text-align: center;
+  margin-top: 26px;
+  font-size: 14px;
+}
+
+/* SIMPLE RESPONSIVE */
+@media (max-width: 900px){
+  .container{
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+  .left{
+    width: 100%;
+    padding-bottom: 0;
+  }
+  .subtitle{
+    width: 100%;
+  }
+}
